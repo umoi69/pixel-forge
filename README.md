@@ -1,10 +1,23 @@
+<div align="center">
+
 # pixel_forge
+
+**AI image in → true pixels out.**
 
 Forge AI "pixel-art-style" images into **true, grid-aligned pixel sprites** — with the features other converters skip: cross-frame grid locking, palette locking, and engine-ready sprite sheets.
 
-Pure Python (Pillow + NumPy). No GPU, no API keys, no signup, no quotas.
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Pure Python](https://img.shields.io/badge/deps-Pillow%20%2B%20NumPy-orange)](pyproject.toml)
+[![No API keys](https://img.shields.io/badge/API%20keys-none-success)](#install)
 
-![before/after](examples/before_after.png)
+Pure Python. No GPU, no signup, no quotas.
+
+<img src="docs/banner.png" alt="pixel_forge banner: soft AI image in, true pixel sprite out" width="720"/>
+
+<img src="docs/demo.gif" alt="demo: a soft AI opossum snapping into a true 64x64 pixel sprite" width="480"/>
+
+</div>
 
 ## Why another converter?
 
